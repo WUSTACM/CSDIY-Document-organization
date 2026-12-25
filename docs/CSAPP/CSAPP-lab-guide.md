@@ -58,7 +58,7 @@ Data(施工中)
 
 [Architecture 点击跳转](http://csdiy.wustacm.com/CSAPP/CSAPP-architecture-lab.html)
 
-Cache(施工中)
+[Cache](http://csdiy.wustacm.com/CSAPP/CSAPP-cache-lab.html)
 
 Shell(施工中)
 
