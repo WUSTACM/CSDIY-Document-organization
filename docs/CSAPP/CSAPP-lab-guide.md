@@ -58,9 +58,9 @@ Data(施工中)
 
 [Architecture 点击跳转](http://csdiy.wustacm.com/CSAPP/CSAPP-architecture-lab.html)
 
-[Cache](http://csdiy.wustacm.com/CSAPP/CSAPP-cache-lab.html)
+[Cache 点击跳转](http://csdiy.wustacm.com/CSAPP/CSAPP-cache-lab.html)
 
-Shell(施工中)
+[Shell 点击跳转](http://csdiy.wustacm.com/CSAPP/CSAPP-shell-lab.html)
 
 Malloc(施工中)
 
